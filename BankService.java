@@ -36,7 +36,7 @@ public class BankService {
 
         System.out.println("Initial Balance: " + acc.getBalance());
 
-        acc.deposit(300);
+        acc.deposit(200);
         System.out.println("Balance after deposit of 700: " + acc.getBalance());
 
         acc.withdraw(100);
